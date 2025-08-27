@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Random Image</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: #f9f9f9;
+    }
+    img {
+      max-width: 100%;
+      max-height: 100%;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <img id="randomImage" alt="Random image" />
+  
+  <script>
+    // 👉 Replace these links with YOUR images
+    const images = [
+      "https://drive.google.com/file/d/1j1lGUFlXetI7PCP0wo3j89neHxLvve72/view?usp=sharing",
+      "https://drive.google.com/file/d/1WK-4PlSPcaaGlE5KiCPh0gzreBe_MTIx/view?usp=drive_link",
+      "https://drive.google.com/file/d/1PA15JhZQFtk5calzu6lyBSf8DxgbDVvf/view?usp=drive_link",
+"https://drive.google.com/file/d/1B_OvwOSoKWJ8TU_4FHOt5J9Nxe3-VhOw/view?usp=drive_link",
+"https://drive.google.com/file/d/1B_OvwOSoKWJ8TU_4FHOt5J9Nxe3-VhOw/view?usp=drive_link",
+"https://drive.google.com/file/d/1dDguJqUg2Cl1R3rY1ZqRctYDmxY8hJql/view?usp=drive_link",
+"https://drive.google.com/file/d/10alb0XCIXBXvJIpOPho9jaEPufIPpTIk/view?usp=drive_link",
+"https://drive.google.com/file/d/1WdIAGhZwfojPVtRxTjv5y-r8WZFFqTO9/view?usp=drive_link",
+"https://drive.google.com/file/d/1FdycDeL7md-Bv3uVh2LPzOqzj6TGKg16/view?usp=drive_link",
+"https://drive.google.com/file/d/1qKzgCVqStNHzX5Zko4iYKNUC-baJksHL/view?usp=drive_link",
+"https://drive.google.com/file/d/1lVGR5x_TOcrilw_cKkgj8KJm-ws8ZUTk/view?usp=drive_link",
+"https://drive.google.com/file/d/1T5eb7lEYwIMpYZ1FpPX70Qbh_dZVnF0s/view?usp=drive_link",
+"https://drive.google.com/file/d/1CD2mkPcay_hycb4Av-x7j8OCCrhq5e5t/view?usp=drive_link",
+"https://drive.google.com/file/d/1JlJqdaKrXG0NqOk2fRYyIGO0xPD0x3E6/view?usp=drive_link",
+"https://drive.google.com/file/d/1Xk1P0QRQ-KFhUAKIdmSZIlyFvmmoRFVB/view?usp=drive_link",
+"https://drive.google.com/file/d/18N5rFjRsVznSX7ztHSth-DlRzNrtX_mN/view?usp=drive_link",
+"https://drive.google.com/file/d/1DvA52MVy_8lqIqeHs9rfaQwii3S2OrbB/view?usp=drive_link",
+"https://drive.google.com/file/d/1V-s05Egztmr3xWJcvyu5bT21rot-ts8o/view?usp=drive_link",
+"https://drive.google.com/file/d/12qGkQNVBFJk-Jk24ujrtSjB75vy8T3DP/view?usp=drive_link",
+"https://drive.google.com/file/d/1_Dn-4i3JGlQrg6Qpf_lW6RxMmTf8gKz5/view?usp=drive_link",
+"https://drive.google.com/file/d/1KtIHpCv_D49d-U1TG4HGnrYIhvJVcObg/view?usp=drive_link"
+
+    ];
+    
+    // Pick a random image
+    const randomIndex = Math.floor(Math.random() * images.length);
+    document.getElementById("randomImage").src = images[randomIndex];
+  </script>
+</body>
+</html>
